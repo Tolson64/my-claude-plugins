@@ -1,0 +1,26 @@
+{
+  "name": "my-claude-plugins",
+  "owner": {
+    "name": "Tolson64",
+    "email": "your-email@example.com"
+  },
+  "metadata": {
+    "description": "个人 Claude Code 插件市场",
+    "version": "1.0.0",
+    "pluginRoot": "./"
+  },
+  "plugins": [
+    {
+      "name": "example-plugin",
+      "source": "./plugins/example-plugin",
+      "description": "示例插件 - 可以替换为你自己的插件",
+      "version": "1.0.0",
+      "author": {
+        "name": "Tolson64"
+      },
+      "license": "MIT",
+      "keywords": ["example", "demo"],
+      "category": "productivity"
+    }
+  ]
+}

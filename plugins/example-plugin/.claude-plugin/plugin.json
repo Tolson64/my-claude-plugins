@@ -1,0 +1,13 @@
+{
+  "name": "example-plugin",
+  "version": "1.0.0",
+  "description": "示例插件 - 演示如何创建 Claude Code 插件",
+  "author": {
+    "name": "Tolson64"
+  },
+  "license": "MIT",
+  "commands": [],
+  "agents": [],
+  "hooks": {},
+  "mcpServers": {}
+}
