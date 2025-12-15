@@ -12,7 +12,33 @@
 
 ## 可用插件
 
-- **example-plugin**: 示例插件 - 可以替换为你自己的插件
+### markdown-formatter - Markdown 图文排版工具
+
+专业的 Markdown 文档优化插件，提供：
+- 📝 自动格式化 Markdown 文档
+- 🖼️ 批量处理图片引用
+- 📑 自动生成文档目录
+- 🤖 智能文档分析代理
+
+**安装：**
+```bash
+/plugin install markdown-formatter@my-claude-plugins
+```
+
+**快速开始：**
+```bash
+/format-markdown      # 格式化当前文档
+/format-images        # 优化图片
+/add-toc             # 生成目录
+```
+
+[查看详细文档](./plugins/markdown-formatter/README.md)
+
+---
+
+### example-plugin - 示例插件
+
+示例插件 - 演示插件结构
 
 ## 添加新插件
 

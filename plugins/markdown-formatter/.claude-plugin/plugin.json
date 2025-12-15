@@ -1,0 +1,20 @@
+{
+  "name": "markdown-formatter",
+  "version": "1.0.0",
+  "description": "专业的 Markdown 图文排版工具 - 自动优化文档格式、处理图片、美化代码块",
+  "author": {
+    "name": "Tolson64",
+    "email": "Tolson64@users.noreply.github.com"
+  },
+  "license": "MIT",
+  "keywords": ["markdown", "formatting", "图文排版", "笔记", "文档"],
+  "category": "productivity",
+  "commands": [
+    "./commands/format-markdown.md",
+    "./commands/format-images.md",
+    "./commands/add-toc.md"
+  ],
+  "agents": [
+    "./agents/markdown-optimizer.md"
+  ]
+}
